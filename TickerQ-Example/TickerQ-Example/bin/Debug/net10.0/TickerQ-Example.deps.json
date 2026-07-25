@@ -1,0 +1,130 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "TickerQ-Example/1.0.0": {
+        "dependencies": {
+          "Microsoft.AspNetCore.OpenApi": "10.0.9",
+          "TickerQ": "10.4.1-beta",
+          "TickerQ.Dashboard": "10.4.1-beta"
+        },
+        "runtime": {
+          "TickerQ-Example.dll": {}
+        }
+      },
+      "Microsoft.AspNetCore.OpenApi/10.0.9": {
+        "dependencies": {
+          "Microsoft.OpenApi": "2.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.AspNetCore.OpenApi.dll": {
+            "assemblyVersion": "10.0.9.0",
+            "fileVersion": "10.0.926.27113"
+          }
+        }
+      },
+      "Microsoft.OpenApi/2.0.0": {
+        "runtime": {
+          "lib/net8.0/Microsoft.OpenApi.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.0.0"
+          }
+        }
+      },
+      "ncrontab/3.3.0": {
+        "runtime": {
+          "lib/netstandard1.0/NCrontab.dll": {
+            "assemblyVersion": "3.2.20120.0",
+            "fileVersion": "3.2.20120.652"
+          }
+        }
+      },
+      "TickerQ/10.4.1-beta": {
+        "dependencies": {
+          "TickerQ.Utilities": "10.4.1-beta"
+        },
+        "runtime": {
+          "lib/net10.0/TickerQ.dll": {
+            "assemblyVersion": "10.4.1.0",
+            "fileVersion": "10.4.1.0"
+          }
+        }
+      },
+      "TickerQ.Dashboard/10.4.1-beta": {
+        "dependencies": {
+          "TickerQ.Utilities": "10.4.1-beta"
+        },
+        "runtime": {
+          "lib/net10.0/TickerQ.Dashboard.dll": {
+            "assemblyVersion": "10.4.1.0",
+            "fileVersion": "10.4.1.0"
+          }
+        }
+      },
+      "TickerQ.Utilities/10.4.1-beta": {
+        "dependencies": {
+          "ncrontab": "3.3.0"
+        },
+        "runtime": {
+          "lib/net10.0/TickerQ.Utilities.dll": {
+            "assemblyVersion": "10.4.1.0",
+            "fileVersion": "10.4.1.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TickerQ-Example/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.AspNetCore.OpenApi/10.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1ihb8FO9cGgEK1/m3CTtT/SfnynwmiZib0W2pcDVj3KSWk/Sca4VOXEtaptKQc582zpFrzTFiwkGRCglt6H+WQ==",
+      "path": "microsoft.aspnetcore.openapi/10.0.9",
+      "hashPath": "microsoft.aspnetcore.openapi.10.0.9.nupkg.sha512"
+    },
+    "Microsoft.OpenApi/2.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-GGYLfzV/G/ct80OZ45JxnWP7NvMX1BCugn/lX7TH5o0lcVaviavsLMTxmFV2AybXWjbi3h6FF1vgZiTK6PXndw==",
+      "path": "microsoft.openapi/2.0.0",
+      "hashPath": "microsoft.openapi.2.0.0.nupkg.sha512"
+    },
+    "ncrontab/3.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-oNHphZD7YiqHJoqX5Myw+lfDDTnnI2i+mCuil8MW2gyHaEejhLOdsS9pqVUGAEIJsu4+OL+m3UmkBcw2gkdtsg==",
+      "path": "ncrontab/3.3.0",
+      "hashPath": "ncrontab.3.3.0.nupkg.sha512"
+    },
+    "TickerQ/10.4.1-beta": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-iW3hKi64Ytzs4V95ojUYb9kldV8CI1EoKLc8JaUKWx2XcgV4v4s/MD3V8JyDnTVQ4fJtQpiHK7Y9wzd9hzbJuw==",
+      "path": "tickerq/10.4.1-beta",
+      "hashPath": "tickerq.10.4.1-beta.nupkg.sha512"
+    },
+    "TickerQ.Dashboard/10.4.1-beta": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MtX/1lCoE0xJtSRJWfAhZ6mKhs8npnIHQyXAWAWE4hGSzMPmmlf3grpb0G/Z7hP/ZE+ZmtDyAwa7jxQHju4dwg==",
+      "path": "tickerq.dashboard/10.4.1-beta",
+      "hashPath": "tickerq.dashboard.10.4.1-beta.nupkg.sha512"
+    },
+    "TickerQ.Utilities/10.4.1-beta": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-NLreQJq8DLhuiFTbdvyutkknn6GY5ARsIIP3E7UywNIx8IUkQ1c7YmH1kJ8cy+MRBYnTVQV08U4fQgf2QNKBBw==",
+      "path": "tickerq.utilities/10.4.1-beta",
+      "hashPath": "tickerq.utilities.10.4.1-beta.nupkg.sha512"
+    }
+  }
+}

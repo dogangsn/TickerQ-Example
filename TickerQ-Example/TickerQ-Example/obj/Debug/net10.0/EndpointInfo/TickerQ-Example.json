@@ -1,0 +1,16 @@
+{
+  "openapi": "3.1.1",
+  "info": {
+    "title": "TickerQ-Example | v1",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://localhost:7063"
+    },
+    {
+      "url": "http://localhost:5070"
+    }
+  ],
+  "paths": { }
+}
