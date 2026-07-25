@@ -58,15 +58,35 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "dependencies": {
-            "Microsoft.AspNetCore.OpenApi": {
+            "Microsoft.EntityFrameworkCore": {
               "target": "Package",
-              "version": "[10.0.9, )"
+              "version": "[10.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[10.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[10.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[11.0.0-preview.6.26359.118, )"
             },
             "TickerQ": {
               "target": "Package",
               "version": "[10.4.1-beta, )"
             },
             "TickerQ.Dashboard": {
+              "target": "Package",
+              "version": "[10.4.1-beta, )"
+            },
+            "TickerQ.EntityFrameworkCore": {
               "target": "Package",
               "version": "[10.4.1-beta, )"
             }

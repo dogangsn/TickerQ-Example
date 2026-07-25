@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TickerQ-Example")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f4f8767a3e8aceb7733b73d905336f3db9b6375a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7288c34b7b28f5ef33bd1e7e91c1d49de25c1291")]
 [assembly: System.Reflection.AssemblyProductAttribute("TickerQ-Example")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TickerQ-Example")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

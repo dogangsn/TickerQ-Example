@@ -1,16 +1,7 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\dogan\\Documents\\Private\\Project\\TickerQ-Example\\TickerQ-Example\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{E28D2181-872D-49B2-B5D8-332EFCA9049D}|TickerQ-Example\\TickerQ-Example.csproj|c:\\users\\dogan\\documents\\private\\project\\tickerq-example\\tickerq-example\\tickerq-example\\mybackground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E28D2181-872D-49B2-B5D8-332EFCA9049D}|TickerQ-Example\\TickerQ-Example.csproj|solutionrelative:tickerq-example\\mybackground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E28D2181-872D-49B2-B5D8-332EFCA9049D}|TickerQ-Example\\TickerQ-Example.csproj|c:\\users\\dogan\\documents\\private\\project\\tickerq-example\\tickerq-example\\tickerq-example\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E28D2181-872D-49B2-B5D8-332EFCA9049D}|TickerQ-Example\\TickerQ-Example.csproj|solutionrelative:tickerq-example\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -18,37 +9,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": -1,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MyBackground.cs",
-              "DocumentMoniker": "C:\\Users\\dogan\\Documents\\Private\\Project\\TickerQ-Example\\TickerQ-Example\\TickerQ-Example\\MyBackground.cs",
-              "RelativeDocumentMoniker": "TickerQ-Example\\MyBackground.cs",
-              "ToolTip": "C:\\Users\\dogan\\Documents\\Private\\Project\\TickerQ-Example\\TickerQ-Example\\TickerQ-Example\\MyBackground.cs",
-              "RelativeToolTip": "TickerQ-Example\\MyBackground.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-25T15:10:16.911Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\dogan\\Documents\\Private\\Project\\TickerQ-Example\\TickerQ-Example\\TickerQ-Example\\Program.cs",
-              "RelativeDocumentMoniker": "TickerQ-Example\\Program.cs",
-              "ToolTip": "C:\\Users\\dogan\\Documents\\Private\\Project\\TickerQ-Example\\TickerQ-Example\\TickerQ-Example\\Program.cs",
-              "RelativeToolTip": "TickerQ-Example\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T20:47:03.952Z",
-              "EditorCaption": ""
             }
           ]
         }
